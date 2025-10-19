@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "Content from main_boss branch" 
+=======
+"Content from conflict_yes branch" 
+>>>>>>> conflict_yes
